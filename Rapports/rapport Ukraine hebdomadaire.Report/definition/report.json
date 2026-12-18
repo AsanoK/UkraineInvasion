@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "CY24SU06",
@@ -11,11 +11,11 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Slava558196374864872.json",
+      "name": "Slava12347377412543059.json",
       "reportVersionAtImport": {
-        "visual": "1.8.91",
-        "report": "2.0.91",
-        "page": "1.3.91"
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
       },
       "type": "RegisteredResources"
     }
@@ -318,7 +318,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "'2026-29'"
+                          "Value": "'2026-50'"
                         }
                       }
                     ]
@@ -331,8 +331,24 @@
         "howCreated": "User"
       },
       {
-        "name": "Filter293a261a7faf9aeae756",
+        "name": "87f564bdec842c2eae63",
         "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Données cartographiques"
+              }
+            },
+            "Property": "lieux.Pays"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "Filter293a261a7faf9aeae756",
+        "ordinal": 6,
         "field": {
           "Column": {
             "Expression": {
@@ -348,7 +364,7 @@
       },
       {
         "name": "fd96afd34c73bb0d9e80",
-        "ordinal": 6,
+        "ordinal": 7,
         "field": {
           "Column": {
             "Expression": {
@@ -385,7 +401,7 @@
           "expanded": {
             "expr": {
               "Literal": {
-                "Value": "false"
+                "Value": "true"
               }
             }
           }
@@ -428,8 +444,8 @@
           "type": "Image"
         },
         {
-          "name": "Slava558196374864872.json",
-          "path": "Slava558196374864872.json",
+          "name": "Slava12347377412543059.json",
+          "path": "Slava12347377412543059.json",
           "type": "CustomTheme"
         }
       ]
@@ -449,5 +465,6 @@
     "isFilterSelectionsButtonEnabled": false,
     "isFieldWellButtonEnabled": false,
     "isApplyAllButtonEnabled": false
-  }
+  },
+  "linguisticSchemaSyncVersion": 2
 }

@@ -554,6 +554,111 @@
           }
         ]
       }
+    },
+    "azureMap": {
+      "UA": {
+        "mapControls": [
+          {
+            "zoom": 3.64,
+            "centerLatitude": 51.846194880794769,
+            "centerLongitude": 37.468147948134629,
+            "defaultStyle": "road",
+            "pitch": 0,
+            "heading": 0,
+            "showLabels": true,
+            "showAdminDistrict2Borders": false,
+            "showAdminDistrictBorders": false,
+            "showBuildingFootprints": false,
+            "showRoadDetails": false,
+            "worldWrap": false,
+            "geocodingCulture": "fr-FR"
+          }
+        ],
+        "bubbleLayer": [
+          {
+            "minBubbleRadius": 4,
+            "maxRadius": 20,
+            "strokeTransparency": 28,
+            "bubbleStrokeWidth": 4,
+            "layerPosition": "labels",
+            "clusteringEnabled": false,
+            "show": true,
+            "clusteredBubbleRadius": 15,
+            "clusteredBubbleBorderShow": false
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": false,
+            "backgroundTransparency": 100,
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "barChart": [
+          {
+            "showModern": false,
+            "heightUnit": "pixels",
+            "mapTransparency": 16,
+            "layerPosition": ""
+          }
+        ],
+        "tileLayer": [
+          {
+            "show": true
+          }
+        ],
+        "referenceLayer": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        ],
+        "background": [
+          {
+            "transparency": 20
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "width": 1,
+            "radius": 25,
+            "color": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            }
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ]
+      }
     }
   }
 }

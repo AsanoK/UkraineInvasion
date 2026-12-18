@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "bdd6cb822eae8224b244",
   "position": {
     "x": 405.59270516717328,
     "y": 7.7811550151975686,
-    "z": 1000,
+    "z": 0,
     "height": 98.2370820668693,
     "width": 863.70820668693011,
     "tabOrder": 0
@@ -393,7 +393,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "45D"
+                  "Value": "20D"
                 }
               }
             }
@@ -459,37 +459,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "95207c55d09610690373",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Mesures"
-              }
-            },
-            "Property": "Assauts russes"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "5568784ed297a93a252d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Mesures"
-              }
-            },
-            "Property": "Assauts russes S-1"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

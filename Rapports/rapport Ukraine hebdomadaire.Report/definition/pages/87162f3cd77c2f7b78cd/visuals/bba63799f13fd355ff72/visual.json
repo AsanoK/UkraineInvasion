@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "bba63799f13fd355ff72",
   "position": {
     "x": 357.93313069908817,
@@ -224,7 +224,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "20D"
+                  "Value": "30D"
                 }
               }
             }

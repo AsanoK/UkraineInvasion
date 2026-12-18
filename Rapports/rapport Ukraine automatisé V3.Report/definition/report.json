@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "CY24SU06",
@@ -77,18 +77,13 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "Slava36049975714283433.json",
-          "path": "Slava36049975714283433.json",
-          "type": "CustomTheme"
+          "name": "avatar9980917903176697.jpg",
+          "path": "avatar9980917903176697.jpg",
+          "type": "Image"
         },
         {
           "name": "pexels-julietberdo-12438937608539520568876.jpg",
           "path": "pexels-julietberdo-12438937608539520568876.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "pexels-julietberdo-124389378788166006045419.jpg",
-          "path": "pexels-julietberdo-124389378788166006045419.jpg",
           "type": "Image"
         },
         {
@@ -97,9 +92,14 @@
           "type": "Image"
         },
         {
-          "name": "avatar9980917903176697.jpg",
-          "path": "avatar9980917903176697.jpg",
+          "name": "pexels-julietberdo-124389378788166006045419.jpg",
+          "path": "pexels-julietberdo-124389378788166006045419.jpg",
           "type": "Image"
+        },
+        {
+          "name": "Slava36049975714283433.json",
+          "path": "Slava36049975714283433.json",
+          "type": "CustomTheme"
         }
       ]
     }
@@ -118,5 +118,6 @@
     "isFilterSelectionsButtonEnabled": false,
     "isFieldWellButtonEnabled": false,
     "isApplyAllButtonEnabled": false
-  }
+  },
+  "linguisticSchemaSyncVersion": 2
 }

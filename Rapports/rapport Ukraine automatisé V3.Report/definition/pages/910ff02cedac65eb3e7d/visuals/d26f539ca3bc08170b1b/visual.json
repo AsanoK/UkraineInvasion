@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "d26f539ca3bc08170b1b",
   "position": {
-    "x": 9.5760598503740653,
-    "y": 129.80881130507066,
+    "x": 9.72644376899696,
+    "y": 129.36170212765958,
     "z": 0,
-    "height": 589.4596841230258,
-    "width": 1270.4239401496259,
+    "height": 411.42857142857144,
+    "width": 1027.1124620060791,
     "tabOrder": 1000
   },
   "visual": {
@@ -47,6 +47,24 @@
             }
           ]
         },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Catégorisation"
+                    }
+                  },
+                  "Property": "Catégorie display"
+                }
+              },
+              "queryRef": "Catégorisation.Catégorie display",
+              "nativeQueryRef": "Catégorie display"
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -59,14 +77,14 @@
                           "Entity": "Pertes_UA"
                         }
                       },
-                      "Property": "Pertes"
+                      "Property": "Progression"
                     }
                   },
                   "Function": 0
                 }
               },
-              "queryRef": "Sum(Pertes_UA.Pertes)",
-              "nativeQueryRef": "Somme de Pertes"
+              "queryRef": "Sum(Pertes_UA.Progression)",
+              "nativeQueryRef": "Somme de Progression"
             }
           ]
         }
@@ -107,45 +125,6 @@
           }
         },
         "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "p",
-              "Entity": "Pertes_UA",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "p"
-                          }
-                        },
-                        "Property": "Catégorie"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Personnel'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
         "howCreated": "User"
       }
     ]

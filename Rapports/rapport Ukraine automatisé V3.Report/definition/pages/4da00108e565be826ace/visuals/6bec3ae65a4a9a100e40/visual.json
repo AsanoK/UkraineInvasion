@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "6bec3ae65a4a9a100e40",
   "position": {
-    "x": 11,
-    "y": 100,
+    "x": 0,
+    "y": 100.18237082066869,
     "z": 0,
-    "height": 617,
-    "width": 372,
+    "height": 616.65653495440733,
+    "width": 391.00303951367783,
     "tabOrder": 0
   },
   "visual": {
@@ -461,7 +461,7 @@
             "calloutSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "0D"
                 }
               }
             },
@@ -764,7 +764,7 @@
         "howCreated": "User"
       },
       {
-        "name": "05b966c8449c9ee5eeda",
+        "name": "ab1623020a95d00ce756",
         "field": {
           "Column": {
             "Expression": {

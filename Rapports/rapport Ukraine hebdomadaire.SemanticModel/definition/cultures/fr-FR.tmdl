@@ -4398,6 +4398,16 @@ cultureInfo fr-FR
 			          }
 			        },
 			        {
+			          "Pays": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "Contrôle": {
 			            "State": "Suggested",
 			            "Source": {
@@ -4779,6 +4789,72 @@ cultureInfo fr-FR
 			    }
 			  },
 			  "Relationships": {
+			    "test_event_date_année_has_test_event_date_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Test events"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_event.date.année": {
+			          "Target": {
+			            "Entity": "test_event.date.année"
+			          }
+			        },
+			        "test_event.date.trimestre": {
+			          "Target": {
+			            "Entity": "test_event.date.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_event.date.année"
+			            },
+			            "Object": {
+			              "Role": "test_event.date.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "années_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_event.date.trimestre"
+			            },
+			            "Object": {
+			              "Role": "test_event.date.année"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_années"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "test_event.date.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "test_event.date.année"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_années2"
+			        }
+			      ]
+			    },
 			    "test_event_date_hiérarchie_de_date_has_test_event_date_jour": {
 			      "Binding": {
 			        "ConceptualEntity": "Test events"
@@ -5105,7 +5181,7 @@ cultureInfo fr-FR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "années_have_trimestres"
+			          "ID": "années_have_trimestres1"
 			        },
 			        {
 			          "Attribute": {
@@ -5118,7 +5194,7 @@ cultureInfo fr-FR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "trimestres_have_années"
+			          "ID": "trimestres_have_années1"
 			        },
 			        {
 			          "Preposition": {
@@ -5468,7 +5544,7 @@ cultureInfo fr-FR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "années_have_trimestres1"
+			          "ID": "années_have_trimestres2"
 			        },
 			        {
 			          "Attribute": {
@@ -5481,7 +5557,7 @@ cultureInfo fr-FR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "trimestres_have_années1"
+			          "ID": "trimestres_have_années2"
 			        },
 			        {
 			          "Preposition": {
@@ -8517,19 +8593,6 @@ cultureInfo fr-FR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "données_cartographiques_have_récente_"
-			        },
-			        {
-			          "DynamicAdjective": {
-			            "Subject": {
-			              "Role": "données_cartographique"
-			            },
-			            "Adjective": {
-			              "Role": "données_cartographique.récente_"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "récente__describe_données_cartographiques"
 			        }
 			      ]
 			    },
@@ -9410,72 +9473,6 @@ cultureInfo fr-FR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "some_calendriers_are_dans_le_passé_calendriers"
-			        }
-			      ]
-			    },
-			    "test_event_date_année_has_test_event_date_trimestre": {
-			      "Binding": {
-			        "ConceptualEntity": "Test events"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "test_event.date.année": {
-			          "Target": {
-			            "Entity": "test_event.date.année"
-			          }
-			        },
-			        "test_event.date.trimestre": {
-			          "Target": {
-			            "Entity": "test_event.date.trimestre"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "test_event.date.année"
-			            },
-			            "Object": {
-			              "Role": "test_event.date.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "années_have_trimestres2"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "test_event.date.trimestre"
-			            },
-			            "Object": {
-			              "Role": "test_event.date.année"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "trimestres_have_années2"
-			        },
-			        {
-			          "Preposition": {
-			            "Subject": {
-			              "Role": "test_event.date.trimestre"
-			            },
-			            "Prepositions": [
-			              {
-			                "in": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "test_event.date.année"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "trimestres_are_in_années2"
 			        }
 			      ]
 			    },

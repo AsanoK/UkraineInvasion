@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "df51fce4c2b7b4d46eca",
   "position": {
     "x": 474.65045592705167,
@@ -873,7 +873,7 @@
                       },
                       "Right": {
                         "Literal": {
-                          "Value": "44L"
+                          "Value": "18L"
                         }
                       }
                     }
@@ -883,95 +883,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "6015b75e323a034d4c11",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Pertes_UA"
-              }
-            },
-            "Property": "Année effective"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "dd59cc5e86ddf3bdaed9",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Catégorisation"
-              }
-            },
-            "Property": "Catégorie sup"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "3d7b9940b28753fb1db8",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Calendrier"
-                  }
-                },
-                "Property": "Date"
-              }
-            },
-            "Function": 2
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8347ca22fb3e315478d2",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Mesures"
-              }
-            },
-            "Property": "Pertes matérielles UTD"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "fa37bbc9164d6938051d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Mesures"
-              }
-            },
-            "Property": "nb pertes humaines"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "ff592b0f521ced37a9f7",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Mesures"
-              }
-            },
-            "Property": "drones"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "99c98d88ac05e61c0a8d",
   "position": {
     "x": 391,
@@ -10,7 +10,7 @@
     "tabOrder": 2000
   },
   "visual": {
-    "visualType": "lineChart",
+    "visualType": "areaChart",
     "query": {
       "queryState": {
         "Category": {
@@ -305,6 +305,17 @@
           "selector": {
             "metadata": "Sum(Assauts russes.Assauts russes)"
           }
+        },
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "80D"
+                }
+              }
+            }
+          }
         }
       ]
     },
@@ -457,7 +468,7 @@
         }
       },
       {
-        "name": "2db9eacf864aa9ad1c0e",
+        "name": "5b7af2a3bb00540809cb",
         "field": {
           "Aggregation": {
             "Expression": {

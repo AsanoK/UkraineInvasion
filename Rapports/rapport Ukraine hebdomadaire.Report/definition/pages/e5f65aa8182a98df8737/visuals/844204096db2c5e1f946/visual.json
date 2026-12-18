@@ -1,10 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "844204096db2c5e1f946",
   "position": {
     "x": 10.699088145896656,
     "y": 120.60790273556232,
-    "z": 2000,
+    "z": 1000,
     "height": 586.50455927051678,
     "width": 384.19452887537994,
     "tabOrder": 1000
@@ -294,7 +294,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "45D"
+                  "Value": "20D"
                 }
               }
             }
@@ -522,20 +522,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "27b61edea33302d399b0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Texte"
-              }
-            },
-            "Property": "Titre_display"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

@@ -44,6 +44,7 @@ table 'Données cartographiques'
 	column Lattitude
 		dataType: double
 		lineageTag: 5331b530-85b1-4f44-8ed9-19750a47af05
+		dataCategory: Latitude
 		summarizeBy: sum
 		sourceColumn: Lattitude
 
@@ -54,6 +55,7 @@ table 'Données cartographiques'
 	column Longitude
 		dataType: double
 		lineageTag: ab96d364-5858-4014-ba35-570421c23a0e
+		dataCategory: Longitude
 		summarizeBy: sum
 		sourceColumn: Longitude
 

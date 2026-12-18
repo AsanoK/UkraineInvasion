@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "9ebb321552ca06246186",
   "position": {
     "x": 391.26164267569857,
@@ -10,7 +10,7 @@
     "tabOrder": 4000
   },
   "visual": {
-    "visualType": "lineChart",
+    "visualType": "areaChart",
     "query": {
       "queryState": {
         "Category": {
@@ -270,6 +270,19 @@
             "id": "3"
           }
         }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "80D"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -468,7 +481,7 @@
         "howCreated": "User"
       },
       {
-        "name": "b24689ba27f34a759ea6",
+        "name": "bb2cc29382a1cc82d90a",
         "field": {
           "Measure": {
             "Expression": {
